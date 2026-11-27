@@ -1,11 +1,11 @@
-ID artefak         : LAB-P02-UC 
-Judul              : Latihan notasi fungsi laboratorium 
-Pertemuan          : 04
-Sumber kebutuhan   : LAB-R01; LAB-R02 
-Jenis/status       : Use case diagram / LATIHAN NOTASI 
-Kakas              : [kakas yang digunakan] 
-Pembuat            : [nama dan NIM] 
-Versi dan tanggal  : v01 / [tanggal pengerjaan] 
-Asumsi             : Hak akses sesuai; autentikasi di luar latihan 
-Pemeriksaan        : [hasil review] 
-Riwayat revisi     : [perubahan yang benar-benar dilakukan]
+ID artefak        : 05
+Judul             : Sistem Informasi Peminjaman dan Pengembalian Peralatan Laboratorium Kampus
+Pertemuan         : 05
+Sumber skenario   : Modul
+Jenis/status      : latihan 
+Kakas             : drawio
+Pembuat           : Neng Isan Lopiani (2406179)
+Versi dan tanggal : v01, 30-10-2026
+Asumsi/pertanyaan : -
+Pemeriksaan       : -
+Riwayat revisi    : -
