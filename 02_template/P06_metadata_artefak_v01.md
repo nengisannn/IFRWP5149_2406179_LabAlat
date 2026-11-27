@@ -1,11 +1,11 @@
-ID artefak              : LAB-P06-UC
-Judul                   : ACTIVTY DIAGRAM   
-Pertemuan               : 6
-Sumber kebutuhan        : LAB-R01; LAB-R04
-Jenis/status            : Latihan
-Kakas                   : Draw.io
-Pembuat                 : Neng isan Lopiani 2406179
-Versi dan tanggal       : v01 / 13-11-2026
-Asumsi                  : Hak akses sesuai; autentikasi di luar latihan
-Pemeriksaan             : [hasil review]
-Riwayat revisi          : [perubahan yang benar-benar dilakukan]
+ID artefak        : P06
+Judul             : Penyusunan ACTIVITY DIAGRAM DARI SKENARIO KE ALUR AKTIVITAS
+Pertemuan         : 06
+Sumber kebutuhan  : Modul dan Jobsheet Praktikum Pertemuan 6
+Jenis/status      : Dokumen aktifiti diagram
+Kakas             : Visual Studio Code / draw.io
+Pembuat           : Neng Isan Lopiani (2406179)
+Versi dan tanggal : v01 / 06-11-2026
+Asumsi            : -
+Pemeriksaan       : -
+Riwayat revisi    : -
