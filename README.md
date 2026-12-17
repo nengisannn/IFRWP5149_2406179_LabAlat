@@ -2,7 +2,7 @@
 
 ### Praktikum Analisis Desain Berorientasi Objek
 
-- 🌱 I'm currently learning **PERTEMUAN 6 Diagram Activity Diagram**
+- 🌱 I'm currently learning **PERTEMUAN 9 COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK**
 
 - 📫 How to reach me **2406179@itg.ac.id**
 
